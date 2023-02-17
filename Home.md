@@ -22,7 +22,7 @@ git clone https://git.einval.com/git/abcde.git
 You need to add it to your path so the included tools can be found during runtime:
 
 ```
-export PATH="/home/gerard/dev/abcde:$PATH"
+export PATH="/home/gerard/dev/github/abcde:$PATH"
 ```
 
 # INSTALLATION PART II

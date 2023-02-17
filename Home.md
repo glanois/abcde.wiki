@@ -1,9 +1,11 @@
 # abcde
 
-Main web page     - https://abcde.einval.com/wiki/
-Git repo          - https://git.einval.com/cgi-bin/gitweb.cgi?p=abcde.git;a=summary
-Git repo to clone - https://git.einval.com/git/abcde.git
-Mailing list      - https://lists.einval.com/cgi-bin/mailman/listinfo/abcde-users
+| Page        | URL                              |
+|---------------|----------------------------------|
+| Main web page | https://abcde.einval.com/wiki/ |
+| Git repo | https://git.einval.com/cgi-bin/gitweb.cgi?p=abcde.git;a=summary |
+| Git repo to clone | https://git.einval.com/git/abcde.git |
+| Mailing list | https://lists.einval.com/cgi-bin/mailman/listinfo/abcde-users |
 
 # INSTALLATION
 

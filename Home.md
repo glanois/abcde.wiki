@@ -6,6 +6,7 @@
 | Git repo | https://git.einval.com/cgi-bin/gitweb.cgi?p=abcde.git;a=summary |
 | Git repo to clone | https://git.einval.com/git/abcde.git |
 | Mailing list | https://lists.einval.com/cgi-bin/mailman/listinfo/abcde-users |
+| Another fork | https://github.com/johnlane/abcde |
 
 # INSTALLATION
 
@@ -23,6 +24,12 @@ You need to add it to your path so the included tools can be found during runtim
 
 ```
 export PATH="/home/gerard/dev/github/abcde:$PATH"
+```
+
+You can customize the editor it uses via the EDITOR environment variable (and since I'm on Ubuntu, it will run through `/usr/bin/sensible-editor`).  When you kill the buffer in Emacs, ripping will continue.
+
+```
+export EDITOR="emacsclient"
 ```
 
 # INSTALLATION PART II

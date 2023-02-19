@@ -93,6 +93,13 @@ cd ~/Music
 abcde -d /dev/sr1 -o 'mp3:-b 256'
 ```
 
+You can use MusicBrainz Picard to audit/edit the tags - https://picard.musicbrainz.org/
+
+```
+sudo apt install picard
+```
+
+
 # DEVELOPMENT
 
 https://docs.github.com/en/get-started/importing-your-projects-to-github/importing-source-code-to-github/importing-a-repository-with-github-importer

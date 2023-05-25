@@ -93,11 +93,7 @@ cd ~/Music
 abcde -d /dev/sr1 -o 'mp3:-b 256'
 ```
 
-You can use MusicBrainz Picard to audit/edit the tags - https://picard.musicbrainz.org/
-
-```
-sudo apt install picard
-```
+You can use eyeD3 to audit/edit the tags - https://eyed3.readthedocs.io/en/latest/
 
 
 # DEVELOPMENT
